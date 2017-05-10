@@ -1,5 +1,15 @@
  - Jest is use as test runner
 
+## Install
+```
+$ npm install --save-dev jest babel-jest babel-preset-es2015 babel-preset-react react-test-renderer
+```
+#### Coverage
+```
+$ jest --coverage
+```
+
+
 
 ## Action Creator
 
@@ -90,4 +100,4 @@ describe('containers', () => {
 
 ## Reference
 [https://gist.github.com/kolodny/50e7384188bb5dc41ebb](https://gist.github.com/kolodny/50e7384188bb5dc41ebb)
-
+[https://facebook.github.io/jest/docs/tutorial-react.html](https://facebook.github.io/jest/docs/tutorial-react.html)
