@@ -67,5 +67,7 @@ The new page is created with new URL `/preload', as the first field `path: '/pre
   },
 ...
 ```
+Open browser with url `localhost:3000/newpage`
+
 <img width="470" alt="screen shot 2017-05-19 at 11 10 08 pm" src="https://cloud.githubusercontent.com/assets/5538753/26254219/578fe700-3ce8-11e7-8aa3-44542b649264.png">
 
