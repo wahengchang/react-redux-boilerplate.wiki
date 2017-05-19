@@ -71,7 +71,7 @@ Open browser with url `localhost:3000/newpage`
 
 <img width="470" alt="screen shot 2017-05-19 at 11 10 08 pm" src="https://cloud.githubusercontent.com/assets/5538753/26254219/578fe700-3ce8-11e7-8aa3-44542b649264.png">
 
-#### Clone 
+## Clone 
 To get the finished repos
 ```
 $ git clone https://github.com/wahengchang/react-redux-boilerplate/tree/addNewPage
