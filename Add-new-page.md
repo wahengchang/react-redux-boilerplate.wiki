@@ -77,5 +77,5 @@ To get the finished repos
 $ git clone https://github.com/wahengchang/react-redux-boilerplate/tree/addNewPage
 ```
 
-# Reference
-[Git Branch](https://github.com/wahengchang/react-redux-boilerplate/tree/addNewPage)
+## Reference
+[https://github.com/wahengchang/react-redux-boilerplate/tree/addNewPage](https://github.com/wahengchang/react-redux-boilerplate/tree/addNewPage)
