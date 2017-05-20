@@ -1,4 +1,4 @@
-add new page
+[blog](https://medium.com/@peterchang_82818/node-javascript-react-redux-isomorphic-boilerplate-tutorial-example-adding-new-page-component-router-match-f0347ad42c67)
 
 It is aa example of adding a static new page(no action) base on the boilerplate, there are 3 files which will be modified(or added).
 
