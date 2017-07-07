@@ -8,6 +8,14 @@ $ cd my-react-app
 $ getstorybook
 ```
 
+## Run
+```
+$ npm i --save-dev @storybook/react
+$ npm run storybook
+```
+
+### open browser localhost:6006
+![storybook_example](https://user-images.githubusercontent.com/5538753/27967267-f915095e-6374-11e7-9b72-63e5995d2e24.jpg)
 
 
 ## Troubleshooting
@@ -27,6 +35,9 @@ solution
 $ npm i --save-dev @storybook/react
 $ npm run storybook
 ```
+
+#### Git commit
+[https://github.com/wahengchang/react-redux-boilerplate/commit/aa2f4d6fd0ce55525bf471904eb82683a3d5d9a6](https://github.com/wahengchang/react-redux-boilerplate/commit/aa2f4d6fd0ce55525bf471904eb82683a3d5d9a6)
 
 ## Reference
  - [https://storybook.js.org/basics/quick-start-guide/
