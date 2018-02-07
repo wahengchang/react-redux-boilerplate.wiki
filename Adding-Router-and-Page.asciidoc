@@ -3,34 +3,34 @@
 ## 1- Creating API Router
 `./src/router/todo.js`
 
-<img src="https://user-images.githubusercontent.com/5538753/35893109-70d8c7bc-0be7-11e8-9277-ae8520f233d0.png" >
+![image](https://user-images.githubusercontent.com/5538753/35893109-70d8c7bc-0be7-11e8-9277-ae8520f233d0.png)
 
 ## 2- Adding Router to express
 `./src/server.js`
 
-<img src="https://user-images.githubusercontent.com/5538753/35893139-9f82ab14-0be7-11e8-94a7-93644cda1cda.png" >
+![image](https://user-images.githubusercontent.com/5538753/35893139-9f82ab14-0be7-11e8-94a7-93644cda1cda.png)
 
 ## 3- Creating fetch todo action API
 `./src/actions/api.js`
 
-<img src="https://user-images.githubusercontent.com/5538753/35893204-e6a641d6-0be7-11e8-90db-a10f7ebe700e.png" >
+![image](https://user-images.githubusercontent.com/5538753/35893204-e6a641d6-0be7-11e8-90db-a10f7ebe700e.png)
 
 ## 4- Creating components
 `./src/components/Todo.js`
 
-<img src="https://user-images.githubusercontent.com/5538753/35893255-207811be-0be8-11e8-8043-86a9ac96c7d5.png" >
+![image](https://user-images.githubusercontent.com/5538753/35893255-207811be-0be8-11e8-8043-86a9ac96c7d5.png)
 
 ## 5- Creating Reducer
 `./src/reducers/todo.js`, after add it to `./src/reducers/index.js`
 
-<img src="https://user-images.githubusercontent.com/5538753/35893279-3951af9c-0be8-11e8-95b5-69bfaf852f30.png" >
+![image](https://user-images.githubusercontent.com/5538753/35893279-3951af9c-0be8-11e8-95b5-69bfaf852f30.png)
 
 ## 6- Creating Container
 Wiring Reducers and Action API in to here `./src/containers/Todo.js`
 
-<img src="https://user-images.githubusercontent.com/5538753/35893319-652ac3d8-0be8-11e8-8d84-a04bc14e6379.png" >
+![image](https://user-images.githubusercontent.com/5538753/35893319-652ac3d8-0be8-11e8-8d84-a04bc14e6379.png)
 
 ## 7- Setup matchConfig.js
 
-<img src="https://user-images.githubusercontent.com/5538753/35893363-b06a8e96-0be8-11e8-869f-72ea58db25c6.png" >
+![image](https://user-images.githubusercontent.com/5538753/35893363-b06a8e96-0be8-11e8-869f-72ea58db25c6.png)
 
